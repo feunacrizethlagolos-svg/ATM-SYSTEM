@@ -1,0 +1,33 @@
+print("===== ATM SYSTEM ======")
+
+balance = 5000
+
+while True:
+    print("1. Check Balance")
+    print("2. Deposit")
+    print("3. Withdraw")
+    print("4. Exit")
+
+    choice = input ("Choose: ")
+
+    if choice == "1":
+        print("\n Your balance is ₱", round(balance,2))
+
+    elif choice == "2":
+        amount = float(input("Enter deposit amount is ₱"))
+
+        if amount > 0:
+            balance = balance + amount
+            print("Deposit successful!")
+            print("New balance is ₱", round(balance,2))
+
+        else:
+            balance = balance - amountprint("Withdrawal successful!")
+            print("New balance is ₱", round(balance,2))
+
+    elif choice == "4":
+        print("\n Thank you for using the ATM!")
+        break
+
+    else:
+        print("Invalid option. Please choose 1-4.")
